@@ -1,0 +1,32 @@
+version: 2
+
+models:
+  - name: ci_demo_orders
+    description: "CI demo: order totals rounded with the round_to_cents macro."
+    columns:
+      - name: order_key
+        data_tests:
+          - not_null
+      - name: total_price
+        data_tests:
+          - not_null
+
+  - name: ci_demo_customers
+    description: "CI demo: customer balances rounded with the round_to_cents macro."
+    columns:
+      - name: customer_key
+        data_tests:
+          - not_null
+      - name: account_balance
+        data_tests:
+          - not_null
+
+  - name: ci_demo_line_items
+    description: "CI demo: line item prices rounded with the round_to_cents macro."
+    columns:
+      - name: order_item_key
+        data_tests:
+          - not_null
+      - name: extended_price
+        data_tests:
+          - not_null
